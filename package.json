@@ -1,0 +1,25 @@
+{
+  "name": "pi-session-env",
+  "version": "0.1.0",
+  "description": "Expose Pi session metadata as environment variables for shell scripts and handoff workflows.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "session",
+    "environment"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  }
+}
